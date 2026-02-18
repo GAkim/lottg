@@ -1,0 +1,44 @@
+{
+  "name": "ollama-tg-bot",
+  "version": "1.0.0",
+  "description": "Telegram bot that connects to your local Ollama instance for AI-powered conversations",
+  "author": "Your Name",
+  "license": "MIT",
+  "type": "module",
+  "main": "dist/index.js",
+  "scripts": {
+    "dev": "vite-node src/index.ts",
+    "build": "vite build",
+    "preview": "node dist/index.js",
+    "setup": "vite-node src/setup.ts",
+    "typecheck": "tsc --noEmit",
+    "clean": "rm -rf dist"
+  },
+  "keywords": [
+    "telegram",
+    "bot",
+    "ollama",
+    "ai",
+    "llm",
+    "chatbot",
+    "typescript"
+  ],
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "axios": "^1.7.2",
+    "chalk": "^4.1.2",
+    "dotenv": "^16.4.5",
+    "inquirer": "^8.2.6",
+    "node-telegram-bot-api": "^0.66.0"
+  },
+  "devDependencies": {
+    "@types/inquirer": "^8.2.10",
+    "@types/node": "^20.14.0",
+    "@types/node-telegram-bot-api": "^0.64.7",
+    "typescript": "^5.4.5",
+    "vite": "^5.4.0",
+    "vite-node": "^2.0.0"
+  }
+}
